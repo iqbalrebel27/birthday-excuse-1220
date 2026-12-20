@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Mrs. Patel Named the Vase Gerald — one-line birthday excuse."""
+"""Colin Has Played Happy Birthday Nine Times — one-line birthday excuse."""
 import os
 
 FALLBACK_ENTRY = (
-    "i sent your flowers to mrs. patel at 14 instead of you at 41, "
-    "she cried, named the vase gerald, and now i owe her a sunday roast "
-    "i cannot cancel"
+    "i got stuck in the lift at 7:18 with colin from 9b and his tuba, "
+    "he's played happy birthday nine times, "
+    "and maintenance just said at least another hour"
 )
 
 
